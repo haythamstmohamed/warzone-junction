@@ -157,4 +157,4 @@ did nothing" when they simply never restarted.
 
 ---
 
-*Call of Duty Warzone · Updated 2026-12-05 · Shared under the MIT License*
+*Call of Duty Warzone · Updated 2026-12-06 · Shared under the MIT License*
